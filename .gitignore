@@ -1,0 +1,18 @@
+# Swift / SwiftPM build output
+.build/
+*.app
+.swiftpm/
+
+# One-time downloads (staged by scripts/install-models.sh) -- never commit model weights
+Models/
+
+# M0 bake-off recordings (Oliver's voice) and any runtime audio -- local only
+recordings/
+*.wav
+*.caf
+
+# App runtime state (would normally live in ~/Library, but never commit if it lands here)
+config.json
+history.jsonl
+
+.DS_Store
